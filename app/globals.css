@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #FAF8F5;
+  --fg: #2C2621;
+  --fg-light: #6B6B6E;
+  --primary: #1E3A5F;
+  --accent: #B8860B;
+  --border: #E6DFD3;
+  --nav-bg: #FAF8F5;
+  --nav-border: #E6DFD3;
+  --footer-bg: #1E3A5F;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1A1A1A;
+    --fg: #F5F5F5;
+    --fg-light: #B0B0B0;
+    --primary: #2A4365;
+    --accent: #C9A845;
+    --border: #4A4A4A;
+    --nav-bg: #2D2D2D;
+    --nav-border: #4A4A4A;
+    --footer-bg: #2D2D2D;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif), serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
